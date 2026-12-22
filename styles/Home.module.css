@@ -2,6 +2,8 @@
   --background: #fafafa;
   --foreground: #fff;
 
+  
+
   --text-primary: #000;
   --text-secondary: #666;
 
@@ -15,6 +17,8 @@
   justify-content: center;
   font-family: var(--font-geist-sans);
   background-color: var(--background);
+
+
 }
 
 .main {
@@ -147,3 +151,22 @@ a.secondary {
   padding: 0.1em 0.4em;
   border-radius: 6px;
 }
+/*
+@media (prefers-color-scheme: dark) {
+  .logo {
+    filter: invert();
+  }
+
+  .page {
+    --background: #000;
+    --foreground: #000;
+
+    --text-primary: #ededed;
+    --text-secondary: #999;
+
+    --button-primary-hover: #ccc;
+    --button-secondary-hover: #1a1a1a;
+    --button-secondary-border: #1a1a1a;
+  }
+}
+*/

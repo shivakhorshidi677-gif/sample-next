@@ -1,0 +1,14 @@
+
+import { useRouter } from "next/router";
+
+export default function Post() {
+  const router = useRouter();
+  const { id } = router.query;
+
+  return (
+    <div>
+      <h1>Post Page</h1>
+      <p>Post ID: {id}</p>
+    </div>
+  );
+}
